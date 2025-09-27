@@ -1,0 +1,44 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body{
+    background-color: #27292c;
+}
+
+.nav-nav{
+    display: flex;
+    align-items: center;
+    width: 495px;
+    justify-content:left;
+    padding: 10px;
+    background-color: #1C1C1C;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.h1_navbar{
+    color: aqua;
+}
+
+.react_logo{
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+}
+
+.main{
+    color: white;
+    width: 400px;
+    height: 400px;
+}
+
+.li-main{
+    margin-bottom: 15px;
+}
+
+.li-main::marker{
+    color: aqua;
+    font-size: 25px;
+}
